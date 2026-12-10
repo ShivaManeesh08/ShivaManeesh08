@@ -1,5 +1,5 @@
 # 💫 Hello World!, I'm Maneesh:
-🔭 Currently building a search engine in Python, one piece at a time. Up next is the inverted index.<br>🤝 Looking to collaborate on Python backend projects and search tools.<br>💬 Ask me about how a search engine turns text into something it can look up.<br>🌱 Currently learning how Raft keeps a distributed key-value store in sync.<br>🏐 Fun fact I played volleyball at the state level for Andhra Pradesh. Off the court, I’m usually looking for a good sunset to photograph.
+🔭 Currently working on my own project.<br>🤝 Looking to collaborate on Python backend projects and search tools.<br>💬 AI/ML Enthusiast.<br>🌱 Data Science Student.<br>
 
 
 ## 🌐 Socials:
